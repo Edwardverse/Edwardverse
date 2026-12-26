@@ -1,6 +1,6 @@
 ## 你好，我是 Edward
 
-我在一家大型游戏公司工作。研究生阶段，我在**布里斯托大学**学习**沉浸式技术**（Immersive Tech）。
+我在一家游戏公司工作。研究生阶段，我在**布里斯托大学**学习**沉浸式技术**（Immersive Tech）。
 
 - **编程语言**　精通 `C#`、`C++`、`Rust` 和 `Python`
 - **游戏引擎**　熟练使用 `Unity`、`Unreal Engine` 和 `Godot`
@@ -14,7 +14,7 @@
 <details>
 <summary>About me in English</summary>
 
-I work at a large game company and studied **Immersive Tech** at the **University of Bristol** as a postgraduate.
+I work at a game company and studied **Immersive Tech** at the **University of Bristol** as a postgraduate.
 
 - **Languages** · I’m highly proficient in `C#`, `C++`, `Rust` and `Python`.
 - **Engines** · I’m comfortable working with `Unity`, `Unreal Engine` and `Godot`.
